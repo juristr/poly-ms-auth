@@ -1,0 +1,21 @@
+{
+  "name": "poly-ms-auth",
+  "version": "1.0.0",
+  "description": "PolyShop auth service - issues and verifies JWTs",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "start": "tsx src/server.ts"
+  },
+  "dependencies": {
+    "@fastify/jwt": "^9",
+    "@fastify/sensible": "^6",
+    "close-with-grace": "^2",
+    "fastify": "^5"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "tsx": "^4",
+    "typescript": "^5"
+  }
+}
