@@ -1,5 +1,7 @@
 # poly-ms-auth
 
+Part of the [poly-ms](https://github.com/juristr/poly-ms) microservices suite.
+
 Authentication service for the **PolyShop** Fastify microservices demo. It is the
 only service that knows the `JWT_SECRET`; it issues and verifies JWTs. Other
 services verify tokens by calling `GET /verify` over HTTP.
