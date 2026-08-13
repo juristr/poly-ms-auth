@@ -55,3 +55,7 @@ TOKEN=$(curl -s localhost:3001/login \
 curl localhost:3001/verify -H "authorization: Bearer $TOKEN"
 curl localhost:3001/me     -H "authorization: Bearer $TOKEN"
 ```
+
+---
+
+herder rocks
